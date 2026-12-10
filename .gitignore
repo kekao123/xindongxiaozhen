@@ -1,0 +1,29 @@
+# ---- 大文件 / 游戏与运行时产物（不入库）----
+xxx.dmp
+*.dmp
+*.mdmp
+
+# 原版二进制与第三方运行时（只保留反编译文本与哈希）
+WEALLSKID Mod Menu_3.0/
+_analysis/cpp2il/
+_analysis/melonloader_zip/
+_analysis/interop/
+_analysis/dummytest/
+_analysis/tools/*.exe
+
+# 部署包：只保留脚本与说明，payload / zip 由 dist/build-package.ps1 重建
+dist/*.zip
+dist/HeartopiaToolkit_部署包/payload/
+dist/HeartopiaToolkit_部署包/_last_game_dir.txt
+dist/HeartopiaToolkit_部署包/诊断结果_*.txt
+dist/_t/
+dist/_ziptest/
+dist/_test_game/
+
+# 构建输出
+HeartopiaToolkit/bin/
+HeartopiaToolkit/obj/
+*.log
+*.user
+*.suo
+.vs/

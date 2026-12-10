@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- HeartopiaToolkit — MelonLoader 0.7.x (net6) mod for Heartopia (xdt.exe, Unity 2020.3.13f1, IL2CPP) -->
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>11.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AssemblyName>HeartopiaToolkit</AssemblyName>
+    <RootNamespace>HeartopiaToolkit</RootNamespace>
+    <NoWarn>$(NoWarn);CS0649;CS0414;CS0169;CS8632;CS0108;CS0114</NoWarn>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>bin\</OutputPath>
+    <DebugType>none</DebugType>
+    <Deterministic>true</Deterministic>
+    <!-- Game folder: MelonLoader\net6\*.dll (loader) + MelonLoader\Il2CppAssemblies\*.dll (generated on first launch with MelonLoader) -->
+    <HeartopiaDir Condition="'$(HeartopiaDir)' == ''">D:\TapTap\PC Games\Heartopia</HeartopiaDir>
+    <!-- Set to true to compile-check against Cpp2IL dummy DLLs when the game has not yet generated Il2CppAssemblies -->
+    <UseDummyReferences Condition="'$(UseDummyReferences)' == ''">false</UseDummyReferences>
+    <DummyDir Condition="'$(DummyDir)' == ''">D:\project\xindongxiaozhen\_analysis\cpp2il</DummyDir>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(UseDummyReferences)' == 'true'">
+    <DefineConstants>$(DefineConstants);DUMMY</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(UseDummyReferences)' != 'true'">
+    <Reference Include="$(HeartopiaDir)\MelonLoader\net6\*.dll" Private="false" />
+    <!-- UnityHelper.dll (a game assembly) declares its own UnityEngine.Object and clashes with CoreModule's; we never use it -->
+    <Reference Include="$(HeartopiaDir)\MelonLoader\Il2CppAssemblies\*.dll" Exclude="$(HeartopiaDir)\MelonLoader\Il2CppAssemblies\UnityHelper.dll" Private="false" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(UseDummyReferences)' == 'true'">
+    <Reference Include="$(HeartopiaDir)\MelonLoader\net6\MelonLoader.dll" Private="false" />
+    <Reference Include="$(HeartopiaDir)\MelonLoader\net6\0Harmony.dll" Private="false" />
+    <Reference Include="$(DummyDir)\*.dll" Exclude="$(DummyDir)\mscorlib.dll" Private="false" />
+    <!-- Compat\Il2CppShim.cs + Compat\UiStubs.cs are picked up by default globbing; their bodies are #if DUMMY -->
+    <!-- The dummy UnityEngine.IMGUIModule is stripped, so the IMGUI layer is replaced by the no-op stubs in dummy mode -->
+    <Compile Remove="UI\Widgets.cs" />
+    <Compile Remove="UI\Menu.cs" />
+  </ItemGroup>
+
+</Project>

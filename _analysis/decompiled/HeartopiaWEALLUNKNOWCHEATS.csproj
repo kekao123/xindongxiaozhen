@@ -1,0 +1,60 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>HeartopiaWEALLUNKNOWCHEATS</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>netcoreapp6.0</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>11.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.AD.png" />
+    <None Remove="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.AF.png" />
+    <None Remove="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.BB.png" />
+    <None Remove="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.BD.png" />
+    <None Remove="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.BK.png" />
+    <None Remove="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.CK.png" />
+    <None Remove="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.ES.png" />
+    <None Remove="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.FS.png" />
+    <None Remove="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.KB.png" />
+    <None Remove="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.MD.png" />
+    <None Remove="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.OK.png" />
+    <None Remove="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.RS.png" />
+    <None Remove="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.SN.png" />
+    <None Remove="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.ST.png" />
+    <None Remove="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.TP.png" />
+    <EmbeddedResource Include="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.AD.png" LogicalName="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.AD.png" />
+    <EmbeddedResource Include="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.AF.png" LogicalName="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.AF.png" />
+    <EmbeddedResource Include="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.BB.png" LogicalName="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.BB.png" />
+    <EmbeddedResource Include="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.BD.png" LogicalName="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.BD.png" />
+    <EmbeddedResource Include="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.BK.png" LogicalName="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.BK.png" />
+    <EmbeddedResource Include="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.CK.png" LogicalName="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.CK.png" />
+    <EmbeddedResource Include="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.ES.png" LogicalName="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.ES.png" />
+    <EmbeddedResource Include="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.FS.png" LogicalName="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.FS.png" />
+    <EmbeddedResource Include="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.KB.png" LogicalName="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.KB.png" />
+    <EmbeddedResource Include="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.MD.png" LogicalName="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.MD.png" />
+    <EmbeddedResource Include="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.OK.png" LogicalName="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.OK.png" />
+    <EmbeddedResource Include="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.RS.png" LogicalName="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.RS.png" />
+    <EmbeddedResource Include="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.SN.png" LogicalName="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.SN.png" />
+    <EmbeddedResource Include="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.ST.png" LogicalName="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.ST.png" />
+    <EmbeddedResource Include="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.TP.png" LogicalName="HeartopiaWEALLUNKNOWCHEATS.Assets.Icons.TP.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="MelonLoader" />
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="UnityEngine.InputLegacyModule" />
+    <Reference Include="0Harmony" />
+    <Reference Include="UnityEngine.UI" />
+    <Reference Include="UnityEngine.IMGUIModule" />
+    <Reference Include="UnityEngine.UIModule" />
+    <Reference Include="Il2Cppmscorlib" />
+    <Reference Include="Il2CppInterop.Runtime" />
+    <Reference Include="UnityEngine.PhysicsModule" />
+    <Reference Include="UnityEngine.TextRenderingModule" />
+    <Reference Include="UnityEngine.ImageConversionModule" />
+  </ItemGroup>
+</Project>
